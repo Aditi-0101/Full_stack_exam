@@ -1,0 +1,27 @@
+# Maven / Java
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+.mvn/timing.properties
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Env & Uploads
+.env
+.env.*
+!.env.example
+backend/uploads/
+uploads/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
